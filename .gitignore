@@ -1,0 +1,28 @@
+# Archivos de entorno con credenciales
+env
+.env
+.env.*
+!.env.example
+
+# Archivos internos de desarrollo (contienen credenciales)
+CLAUDE.md
+
+# QR codes de WhatsApp
+qr_whatsapp.png
+*.png
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Node
+node_modules/
+
+# Docker volumes locales
+postgres_data/
+evolution_instances/
+evolution_redis/
